@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>IFRS 17 P&amp;C PAA (LRC + LIC) Valuation Report</title>
+<style>
+  :root {
+    --bg: #fbf7f0;
+    --card: #fffdf8;
+    --ink: #241f1a;
+    --muted: #6c6258;
+    --accent: #b85d2b;
+    --accent2: #2d6a4f;
+    --border: #e6dccf;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 18px;
+    background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Georgia, serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  header { border-bottom: 2px solid var(--border); padding-bottom: 18px; margin-bottom: 24px; }
+  .eyebrow { text-transform: uppercase; letter-spacing: 0.12em; font-size: 12px; color: var(--accent); font-weight: 700; }
+  h1 { margin: 6px 0 8px; font-size: 30px; }
+  .sub { color: var(--muted); margin: 0; font-size: 15px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 14px; margin: 22px 0; }
+  .kpi { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+  .kpi .lbl { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .kpi .val { font-size: 24px; font-weight: 700; margin-top: 4px; color: var(--ink); }
+  .kpi .note { font-size: 12px; color: var(--accent2); margin-top: 2px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 22px; margin-bottom: 20px; }
+  h2 { margin: 0 0 12px; font-size: 19px; color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-size: 12px; text-transform: uppercase; }
+  .memo { white-space: pre-wrap; background: #f6efe4; padding: 16px; border-left: 4px solid var(--accent); border-radius: 8px; font-size: 14px; }
+  footer { text-align: center; color: var(--muted); font-size: 12px; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Actuarial Science · IFRS 17 Non-Life P&amp;C Valuation</div>
+    <h1>IFRS 17 P&amp;C PAA (LRC + LIC) Valuation Report</h1>
+    <p class="sub">Premium Allocation Approach, onerous contract loss component test, bottom-up LIC discounting, and 75th-percentile Risk Adjustment.</p>
+  </header>
+  <section class="kpis"><div class="kpi"><div class="lbl">Total IFRS 17 Liability</div><div class="val">$35.33M</div><div class="note">LRC (2 groups) + LIC</div></div><div class="kpi"><div class="lbl">Discounted LIC (BEL+RA)</div><div class="val">$18.75M</div><div class="note">Discount relief $1.27M</div></div><div class="kpi"><div class="lbl">Risk Adjustment (75% CL)</div><div class="val">$1.52M</div><div class="note">OCI +50bp shift: $-127,090</div></div><div class="kpi"><div class="lbl">Onerous Loss Component</div><div class="val">$625,920</div><div class="note">Onerous CR 108.0%</div></div></section>
+  
+  <div class="card">
+    <h2>IFRS 17 LIC Payout Pattern: Undiscounted vs Bottom-Up Discounted PV BEL</h2>
+    <svg viewBox="0 0 860 220" width="100%" style="background:#f9f4eb;border-radius:10px"><line x1="58" y1="184" x2="842" y2="184" stroke="#cbbba7" stroke-width="1.5"/><rect x="76.0" y="44.0" width="55.8" height="140.0" rx="4" fill="#cbbba7"/><rect x="137.8" y="47.2" width="55.8" height="136.8" rx="4" fill="#b85d2b"/><text x="134.8" y="206" text-anchor="middle" font-size="11" fill="#6c6258">Year 1 (42.0%)</text><rect x="231.6" y="97.3" width="55.8" height="86.7" rx="4" fill="#cbbba7"/><rect x="293.4" y="103.0" width="55.8" height="81.0" rx="4" fill="#b85d2b"/><text x="290.4" y="206" text-anchor="middle" font-size="11" fill="#6c6258">Year 2 (26.0%)</text><rect x="387.2" y="130.7" width="55.8" height="53.3" rx="4" fill="#cbbba7"/><rect x="449.0" y="136.2" width="55.8" height="47.8" rx="4" fill="#b85d2b"/><text x="446.0" y="206" text-anchor="middle" font-size="11" fill="#6c6258">Year 3 (16.0%)</text><rect x="542.8" y="150.7" width="55.8" height="33.3" rx="4" fill="#cbbba7"/><rect x="604.6" y="155.4" width="55.8" height="28.6" rx="4" fill="#b85d2b"/><text x="601.6" y="206" text-anchor="middle" font-size="11" fill="#6c6258">Year 4 (10.0%)</text><rect x="698.4" y="164.0" width="55.8" height="20.0" rx="4" fill="#cbbba7"/><rect x="760.2" y="167.7" width="55.8" height="16.3" rx="4" fill="#b85d2b"/><text x="757.2" y="206" text-anchor="middle" font-size="11" fill="#6c6258">Year 5 (6.0%)</text><text x="72" y="24" font-size="12" fill="#6c6258">Taupe: Undiscounted Cash Flow</text><text x="275" y="24" font-size="12" font-weight="700" fill="#b85d2b">Terracotta: IFRS 17 Discounted PV BEL</text></svg>
+  </div>
+  <div class="card">
+    <h2>LIC Cash-Flow Discounting Schedule</h2>
+    <table>
+      <tr><th>Payout Year</th><th>Pattern %</th><th>Undiscounted CF</th><th>Discount Rate (RF + ILP)</th><th>Discounted PV BEL</th></tr>
+      <tr><td>Year 1</td><td>42.0%</td><td>$7,770,000.00</td><td>4.70%</td><td><b>$7,593,599.33</b></td></tr><tr><td>Year 2</td><td>26.0%</td><td>$4,810,000.00</td><td>4.60%</td><td><b>$4,496,219.96</b></td></tr><tr><td>Year 3</td><td>16.0%</td><td>$2,960,000.00</td><td>4.50%</td><td><b>$2,651,557.11</b></td></tr><tr><td>Year 4</td><td>10.0%</td><td>$1,850,000.00</td><td>4.50%</td><td><b>$1,585,859.51</b></td></tr><tr><td>Year 5</td><td>6.0%</td><td>$1,110,000.00</td><td>4.60%</td><td><b>$906,630.65</b></td></tr>
+    </table>
+  </div>
+  <div class="card">
+    <h2>LRC Cohort Onerous Test (Profitable vs Onerous Group)</h2>
+    <table>
+      <tr><th>Cohort</th><th>Unearned Prem</th><th>LRC excl. LC</th><th>Loss Component</th><th>Total LRC</th><th>Onerous?</th></tr>
+      <tr><td>Profitable Auto</td><td>$13,750,000</td><td>$11,825,000</td><td>$0</td><td><b>$11,825,000</b></td><td>False</td></tr>
+      <tr><td>Onerous Property</td><td>$4,800,000</td><td>$4,128,000</td><td><b>$625,920</b></td><td><b>$4,753,920</b></td><td><b>True</b></td></tr>
+    </table>
+  </div>
+
+  <footer>Generated with zero-dependency Python · Kai Teng (TurkeyKai) Quantitative &amp; Actuarial Portfolio</footer>
+</div>
+</body>
+</html>
